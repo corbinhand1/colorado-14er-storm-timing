@@ -1,0 +1,12 @@
+{
+  "upload_type": "dataset",
+  "title": "Colorado 14er Afternoon Storm Timing: Hourly Rain Frequency for Six Ranges, July-August 2015-2024",
+  "description": "<p>Share of summer hours with measurable rain (at least 0.2 mm) by hour of day, Mountain Daylight Time, for six Colorado 14er ranges (Front Range, Tenmile/Mosquito, Sawatch, Elk Mountains, San Juans, Sangre de Cristo), July 1 to August 31 of each year 2015-2024, from NASA POWER hourly PRECTOTCORR (MERRA-2 based). Across the six ranges, rain falls in about 6% of hours at 9 AM, 11% at noon and 19% at 3 PM.</p><p>Interactive charts and methods: <a href=\"https://corbinoutdoors.com/colorado-14er-afternoon-storms/\">https://corbinoutdoors.com/colorado-14er-afternoon-storms/</a>. Plan a start and turnaround time from the live NWS forecast: <a href=\"https://corbinoutdoors.com/tools/14er-start-time-calculator/\">14er Start Time Calculator</a>.</p><p>Data obtained from the NASA Langley Research Center (LaRC) POWER Project funded through the NASA Earth Science/Applied Science Program.</p>",
+  "creators": [{"name": "Hand, Corbin", "affiliation": "Corbin Outdoors"}],
+  "license": "cc-by-4.0",
+  "keywords": ["Colorado", "14ers", "thunderstorms", "precipitation", "hiking safety", "NASA POWER", "MERRA-2", "mountain weather"],
+  "related_identifiers": [
+    {"identifier": "https://corbinoutdoors.com/colorado-14er-afternoon-storms/", "relation": "isDocumentedBy", "resource_type": "publication-other"},
+    {"identifier": "https://corbinoutdoors.com/tools/14er-start-time-calculator/", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}
